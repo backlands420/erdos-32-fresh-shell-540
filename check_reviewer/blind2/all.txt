@@ -1,0 +1,240 @@
+N=481 half=E k=6 SAT verified=1 sol=2 18 166 220 24 224 nodes=1051 t=.004358358
+N=481 half=O k=6 SAT verified=1 sol=11 3 105 7 169 107 nodes=15317 t=.005779888
+N=482 half=E k=6 SAT verified=1 sol=2 18 166 220 24 224 nodes=1051 t=.006302554
+N=481 half=E k=5 UNSAT nodes=340876 t=.048041752
+N=481 half=O k=5 UNSAT nodes=325928 t=.047578642
+N=482 half=O k=6 SAT verified=1 sol=11 3 105 7 169 107 nodes=14405 t=.003857017
+N=482 half=E k=5 UNSAT nodes=340876 t=.046783671
+N=482 half=O k=5 UNSAT nodes=323803 t=.052955682
+N=483 half=E k=6 SAT verified=1 sol=2 168 6 10 106 104 nodes=262653 t=.037237660
+N=483 half=E k=5 UNSAT nodes=338069 t=.046126651
+N=483 half=O k=5 UNSAT nodes=337539 t=.047692990
+N=483 half=O k=6 SAT verified=1 sol=3 169 7 11 107 105 nodes=262653 t=.039554041
+N=484 half=E k=6 SAT verified=1 sol=2 168 6 10 106 104 nodes=262653 t=.029408271
+N=484 half=E k=5 UNSAT nodes=338069 t=.055152238
+N=484 half=O k=6 SAT verified=1 sol=3 169 7 11 107 105 nodes=262653 t=.034960419
+N=484 half=O k=5 UNSAT nodes=337911 t=.046562727
+N=485 half=E k=5 UNSAT nodes=353429 t=.049956824
+N=485 half=E k=6 SAT verified=1 sol=12 178 116 20 16 114 nodes=192795 t=.027542338
+N=485 half=O k=6 SAT verified=1 sol=3 169 7 11 107 105 nodes=262653 t=.046144841
+N=486 half=E k=6 SAT verified=1 sol=12 178 116 20 16 114 nodes=192795 t=.023377433
+N=485 half=O k=5 UNSAT nodes=337911 t=.056886230
+N=486 half=E k=5 UNSAT nodes=353429 t=.057984924
+N=486 half=O k=6 SAT verified=1 sol=3 169 7 107 11 105 nodes=261343 t=.034539573
+N=486 half=O k=5 UNSAT nodes=337572 t=.058362587
+N=487 half=E k=6 SAT verified=1 sol=12 178 116 20 16 114 nodes=192795 t=.025608031
+N=487 half=E k=5 UNSAT nodes=356922 t=.057471554
+N=487 half=O k=6 SAT verified=1 sol=13 179 21 117 17 115 nodes=202223 t=.031398166
+N=487 half=O k=5 UNSAT nodes=351214 t=.057156247
+N=488 half=E k=6 SAT verified=1 sol=12 178 116 20 16 114 nodes=192795 t=.031690423
+N=488 half=E k=5 UNSAT nodes=356922 t=.062154508
+N=488 half=O k=6 SAT verified=1 sol=13 179 21 117 17 115 nodes=245005 t=.033246238
+N=489 half=E k=6 SAT verified=1 sol=10 176 18 112 114 14 nodes=63463 t=.010526755
+N=488 half=O k=5 UNSAT nodes=351874 t=.056636504
+N=489 half=E k=5 UNSAT nodes=347318 t=.051090377
+N=490 half=E k=6 SAT verified=1 sol=10 176 18 112 114 14 nodes=63463 t=.009266746
+N=489 half=O k=6 SAT verified=1 sol=13 179 21 117 17 115 nodes=245005 t=.032193848
+N=489 half=O k=5 UNSAT nodes=351874 t=.063449480
+N=490 half=O k=6 SAT verified=1 sol=13 179 21 117 17 115 nodes=245005 t=.032396021
+N=490 half=E k=5 UNSAT nodes=347318 t=.056286608
+N=490 half=O k=5 UNSAT nodes=346045 t=.050851945
+N=491 half=E k=6 SAT verified=1 sol=10 176 18 112 114 14 nodes=117386 t=.016537243
+N=491 half=O k=6 SAT verified=1 sol=11 177 19 113 115 15 nodes=117386 t=.016675407
+N=491 half=E k=5 UNSAT nodes=346719 t=.062540253
+N=492 half=E k=6 SAT verified=1 sol=10 176 18 112 114 14 nodes=117386 t=.018525883
+N=491 half=O k=5 UNSAT nodes=344267 t=.056072586
+N=492 half=O k=6 SAT verified=1 sol=11 177 19 113 115 15 nodes=117386 t=.016771301
+N=492 half=E k=5 UNSAT nodes=346719 t=.058409285
+N=493 half=E k=6 SAT verified=1 sol=10 176 18 112 114 14 nodes=122993 t=.017778298
+N=492 half=O k=5 UNSAT nodes=345065 t=.059496541
+N=493 half=O k=6 SAT verified=1 sol=11 177 19 113 115 15 nodes=117386 t=.017190663
+N=493 half=E k=5 UNSAT nodes=362985 t=.074174900
+N=494 half=E k=6 SAT verified=1 sol=10 176 18 112 114 14 nodes=122993 t=.017736297
+N=493 half=O k=5 UNSAT nodes=345065 t=.056746232
+N=494 half=O k=6 SAT verified=1 sol=11 177 19 113 115 15 nodes=145684 t=.029950365
+N=495 half=E k=6 SAT verified=1 sol=10 176 18 112 114 14 nodes=155001 t=.019401310
+N=494 half=O k=5 UNSAT nodes=341451 t=.059194361
+N=494 half=E k=5 UNSAT nodes=362985 t=.083584067
+N=495 half=E k=5 UNSAT nodes=360777 t=.058112732
+N=495 half=O k=6 SAT verified=1 sol=11 177 19 113 115 15 nodes=155001 t=.022321111
+N=496 half=E k=6 SAT verified=1 sol=10 176 18 112 114 14 nodes=155001 t=.021853521
+N=496 half=O k=6 SAT verified=1 sol=11 177 113 19 115 15 nodes=88147 t=.013292089
+N=495 half=O k=5 UNSAT nodes=361629 t=.059703278
+N=496 half=E k=5 UNSAT nodes=360777 t=.061512471
+N=497 half=E k=6 SAT verified=1 sol=10 18 176 14 114 112 nodes=24869 t=.005630753
+N=496 half=O k=5 UNSAT nodes=368969 t=.059371431
+N=497 half=O k=6 SAT verified=1 sol=11 177 113 19 115 15 nodes=88147 t=.013361694
+N=498 half=E k=6 SAT verified=1 sol=10 18 176 14 114 112 nodes=24869 t=.005363732
+N=497 half=E k=5 UNSAT nodes=369371 t=.060274923
+N=498 half=O k=6 SAT verified=1 sol=11 177 113 19 115 15 nodes=88147 t=.012467181
+N=497 half=O k=5 UNSAT nodes=368969 t=.062133598
+N=499 half=E k=6 SAT verified=1 sol=10 18 176 14 114 112 nodes=24869 t=.005616420
+N=498 half=E k=5 UNSAT nodes=369371 t=.056859417
+N=499 half=O k=6 SAT verified=1 sol=11 19 177 15 115 113 nodes=24869 t=.005791688
+N=498 half=O k=5 UNSAT nodes=361185 t=.058163843
+N=500 half=E k=6 SAT verified=1 sol=10 18 176 14 114 112 nodes=24869 t=.005730871
+N=499 half=E k=5 UNSAT nodes=363186 t=.054684572
+N=500 half=O k=6 SAT verified=1 sol=11 19 177 115 113 15 nodes=23912 t=.005093750
+N=499 half=O k=5 UNSAT nodes=360873 t=.058162104
+N=500 half=E k=5 UNSAT nodes=363186 t=.060278568
+N=500 half=O k=5 UNSAT nodes=358565 t=.058575493
+N=501 half=O k=6 SAT verified=1 sol=11 19 177 115 113 15 nodes=23912 t=.005520828
+N=501 half=E k=5 UNSAT nodes=380137 t=.056263301
+N=501 half=E k=6 SAT verified=1 sol=2 104 6 168 106 10 nodes=360223 t=.050810336
+N=501 half=O k=5 UNSAT nodes=358565 t=.059764309
+N=502 half=O k=6 SAT verified=1 sol=11 19 177 115 113 15 nodes=23793 t=.007335710
+N=502 half=E k=6 SAT verified=1 sol=2 104 6 168 106 10 nodes=360223 t=.043481793
+N=502 half=E k=5 UNSAT nodes=380137 t=.065173228
+N=502 half=O k=5 UNSAT nodes=359883 t=.063398541
+N=503 half=E k=6 SAT verified=1 sol=2 104 6 168 106 10 nodes=335537 t=.044580202
+N=503 half=E k=5 UNSAT nodes=379058 t=.065647918
+N=503 half=O k=6 SAT verified=1 sol=3 105 7 169 107 11 nodes=335537 t=.047442581
+N=503 half=O k=5 UNSAT nodes=379527 t=.068936769
+N=504 half=E k=5 UNSAT nodes=379058 t=.063685865
+N=504 half=E k=6 SAT verified=1 sol=2 104 6 168 106 10 nodes=335537 t=.044670905
+N=505 half=E k=6 SAT verified=1 sol=2 10 106 104 168 6 nodes=5069 t=.003603496
+N=504 half=O k=6 SAT verified=1 sol=3 105 7 169 107 11 nodes=337187 t=.054079076
+N=504 half=O k=5 UNSAT nodes=377089 t=.063871763
+N=505 half=E k=5 UNSAT nodes=380763 t=.066969825
+N=505 half=O k=5 UNSAT nodes=377089 t=.062923971
+N=505 half=O k=6 SAT verified=1 sol=3 105 7 169 107 11 nodes=337187 t=.045931277
+N=506 half=E k=6 SAT verified=1 sol=2 10 106 104 168 6 nodes=5069 t=.003992236
+N=506 half=E k=5 UNSAT nodes=380763 t=.062700781
+N=507 half=E k=6 SAT verified=1 sol=2 10 106 104 168 6 nodes=5069 t=.003178508
+N=506 half=O k=6 SAT verified=1 sol=3 105 7 169 107 11 nodes=337187 t=.040295041
+N=507 half=O k=6 SAT verified=1 sol=3 11 107 105 169 7 nodes=5069 t=.003221945
+N=506 half=O k=5 UNSAT nodes=374384 t=.063194079
+N=508 half=E k=6 SAT verified=1 sol=2 10 106 104 168 6 nodes=5069 t=.003450688
+N=507 half=E k=5 UNSAT nodes=379352 t=.066270648
+N=508 half=O k=6 SAT verified=1 sol=3 11 107 105 169 7 nodes=5041 t=.003448485
+N=507 half=O k=5 UNSAT nodes=379542 t=.056741053
+N=509 half=E k=6 SAT verified=1 sol=10 176 18 112 14 114 nodes=114208 t=.015422026
+N=508 half=E k=5 UNSAT nodes=379352 t=.060328337
+N=509 half=O k=6 SAT verified=1 sol=3 11 107 105 169 7 nodes=5041 t=.003394402
+N=508 half=O k=5 UNSAT nodes=380793 t=.065471954
+N=509 half=E k=5 UNSAT nodes=401118 t=.067265717
+N=510 half=E k=6 SAT verified=1 sol=10 176 18 112 14 114 nodes=114208 t=.015366420
+N=510 half=O k=6 SAT verified=1 sol=3 11 107 105 169 7 nodes=5041 t=.003303759
+N=509 half=O k=5 UNSAT nodes=380793 t=.057906320
+N=511 half=E k=6 SAT verified=1 sol=10 176 18 112 14 114 nodes=114208 t=.015143954
+N=510 half=E k=5 UNSAT nodes=401118 t=.069040448
+N=510 half=O k=5 UNSAT nodes=380858 t=.055773096
+N=511 half=O k=6 SAT verified=1 sol=11 177 19 113 15 115 nodes=114208 t=.017003675
+N=511 half=E k=5 UNSAT nodes=394471 t=.067602675
+N=512 half=E k=6 SAT verified=1 sol=10 176 18 112 14 114 nodes=114208 t=.017142381
+N=511 half=O k=5 UNSAT nodes=397473 t=.059789752
+N=512 half=O k=6 SAT verified=1 sol=11 177 19 113 15 115 nodes=114208 t=.017031292
+N=512 half=E k=5 UNSAT nodes=394471 t=.058246328
+N=513 half=E k=6 SAT verified=1 sol=10 2 104 6 106 168 nodes=17788 t=.005217684
+N=513 half=O k=6 SAT verified=1 sol=11 177 19 113 15 115 nodes=114208 t=.017056760
+N=512 half=O k=5 UNSAT nodes=393113 t=.064558515
+N=514 half=E k=6 SAT verified=1 sol=10 2 104 6 106 168 nodes=17788 t=.005110324
+N=513 half=E k=5 UNSAT nodes=395263 t=.065584223
+N=513 half=O k=5 UNSAT nodes=393113 t=.058449159
+N=514 half=O k=6 SAT verified=1 sol=11 177 19 113 15 115 nodes=114185 t=.016986507
+N=515 half=E k=6 SAT verified=1 sol=10 2 104 6 106 168 nodes=16085 t=.005267632
+N=514 half=E k=5 UNSAT nodes=395263 t=.067107182
+N=515 half=O k=6 SAT verified=1 sol=11 3 105 7 107 169 nodes=16085 t=.004666094
+N=514 half=O k=5 UNSAT nodes=394863 t=.068248633
+N=516 half=E k=6 SAT verified=1 sol=10 2 104 6 106 168 nodes=16085 t=.005133213
+N=515 half=E k=5 UNSAT nodes=399119 t=.062532865
+N=516 half=O k=6 SAT verified=1 sol=11 3 105 7 107 169 nodes=16603 t=.004827774
+N=515 half=O k=5 UNSAT nodes=397877 t=.067611371
+N=516 half=E k=5 UNSAT nodes=399119 t=.073044134
+N=516 half=O k=5 UNSAT nodes=399662 t=.069479891
+N=517 half=E k=6 SAT verified=1 sol=2 104 6 168 106 10 nodes=381216 t=.051888313
+N=517 half=O k=6 SAT verified=1 sol=11 3 105 7 107 169 nodes=16603 t=.006390302
+N=517 half=E k=5 UNSAT nodes=418984 t=.074082294
+N=517 half=O k=5 UNSAT nodes=399662 t=.067831897
+N=518 half=E k=6 SAT verified=1 sol=2 104 6 168 106 10 nodes=381216 t=.050952147
+N=518 half=O k=6 SAT verified=1 sol=11 3 105 7 107 169 nodes=16603 t=.005847615
+N=518 half=E k=5 UNSAT nodes=418984 t=.070285557
+N=518 half=O k=5 UNSAT nodes=393768 t=.066837490
+N=519 half=E k=6 SAT verified=1 sol=2 104 6 168 106 10 nodes=381216 t=.047838872
+N=519 half=E k=5 UNSAT nodes=406609 t=.069514021
+N=519 half=O k=6 SAT verified=1 sol=3 105 7 169 107 11 nodes=381216 t=.051129330
+N=519 half=O k=5 UNSAT nodes=407221 t=.067703336
+N=520 half=E k=6 SAT verified=1 sol=2 104 6 168 106 10 nodes=381216 t=.051542168
+N=520 half=E k=5 UNSAT nodes=406609 t=.070698874
+N=520 half=O k=6 SAT verified=1 sol=3 105 7 169 107 11 nodes=381216 t=.050138885
+N=521 half=E k=6 SAT verified=1 sol=2 10 106 104 168 6 nodes=6311 t=.004123833
+N=520 half=O k=5 UNSAT nodes=408595 t=.072191176
+N=521 half=O k=6 SAT verified=1 sol=3 105 7 169 107 11 nodes=381216 t=.053593285
+N=521 half=E k=5 UNSAT nodes=411909 t=.064417670
+N=521 half=O k=5 UNSAT nodes=408595 t=.065195192
+N=522 half=E k=6 SAT verified=1 sol=2 10 106 104 168 6 nodes=6311 t=.003728262
+N=522 half=E k=5 UNSAT nodes=411909 t=.072041772
+N=523 half=E k=6 SAT verified=1 sol=2 10 106 104 168 6 nodes=7349 t=.003684630
+N=522 half=O k=6 SAT verified=1 sol=3 105 7 169 107 11 nodes=375490 t=.050600973
+N=522 half=O k=5 UNSAT nodes=406437 t=.061606043
+N=523 half=O k=6 SAT verified=1 sol=3 11 107 105 169 7 nodes=7349 t=.003874947
+N=524 half=E k=6 SAT verified=1 sol=2 10 106 104 168 6 nodes=7349 t=.003750590
+N=523 half=E k=5 UNSAT nodes=411884 t=.069666582
+N=524 half=O k=6 SAT verified=1 sol=3 11 107 105 169 7 nodes=5398 t=.003456665
+N=523 half=O k=5 UNSAT nodes=411546 t=.071805021
+N=524 half=E k=5 UNSAT nodes=411884 t=.073041864
+N=525 half=E k=6 SAT verified=1 sol=10 168 106 6 2 104 nodes=199825 t=.027972452
+N=525 half=O k=6 SAT verified=1 sol=3 11 107 105 169 7 nodes=5398 t=.003814489
+N=524 half=O k=5 UNSAT nodes=401397 t=.067921060
+N=525 half=E k=5 UNSAT nodes=427037 t=.072232113
+N=526 half=E k=6 SAT verified=1 sol=10 168 106 6 2 104 nodes=199825 t=.028562137
+N=526 half=O k=6 SAT verified=1 sol=3 11 107 105 169 7 nodes=5442 t=.003936488
+N=525 half=O k=5 UNSAT nodes=401397 t=.068295002
+N=526 half=E k=5 UNSAT nodes=427037 t=.073442634
+N=526 half=O k=5 UNSAT nodes=400574 t=.070995710
+N=527 half=E k=6 SAT verified=1 sol=10 168 106 6 2 104 nodes=199047 t=.028234647
+N=527 half=E k=5 UNSAT nodes=415095 t=.073178640
+N=527 half=O k=6 SAT verified=1 sol=11 169 107 7 3 105 nodes=199047 t=.028361919
+N=528 half=E k=6 SAT verified=1 sol=10 168 106 6 2 104 nodes=199047 t=.028302999
+N=527 half=O k=5 UNSAT nodes=421146 t=.075361555
+N=528 half=E k=5 UNSAT nodes=415095 t=.071594154
+N=528 half=O k=5 UNSAT nodes=406901 t=.070962680
+N=529 half=E k=5 UNSAT nodes=425698 t=.068094027
+N=529 half=O k=5 UNSAT nodes=406901 t=.071536713
+N=530 half=E k=5 UNSAT nodes=425698 t=.075554325
+N=529 half=O k=6 SAT verified=1 sol=103 1 5 167 9 105 nodes=5179226 t=.616098446
+N=528 half=O k=6 SAT verified=1 sol=103 1 5 167 9 105 nodes=5179226 t=.702212744
+N=530 half=O k=5 UNSAT nodes=403274 t=.070250555
+N=529 half=E k=6 SAT verified=1 sol=104 166 8 4 102 0 nodes=5486226 t=.750748139
+N=531 half=E k=5 UNSAT nodes=435627 t=.076328885
+N=531 half=O k=5 UNSAT nodes=427541 t=.075463209
+N=530 half=E k=6 SAT verified=1 sol=104 166 8 4 102 0 nodes=5486226 t=.746829930
+N=532 half=E k=5 UNSAT nodes=435627 t=.081001287
+N=530 half=O k=6 UNSAT nodes=8492260 t=1.188008684
+N=531 half=E k=6 UNSAT nodes=8625755 t=1.200244324
+N=532 half=O k=5 UNSAT nodes=430305 t=.073368119
+N=533 half=E k=5 UNSAT nodes=448375 t=.076879504
+N=531 half=O k=6 UNSAT nodes=8594371 t=1.156105643
+N=532 half=E k=6 UNSAT nodes=8625755 t=1.107009372
+N=533 half=O k=5 UNSAT nodes=430305 t=.078843552
+N=534 half=E k=5 UNSAT nodes=448375 t=.080090731
+N=532 half=O k=6 UNSAT nodes=8591596 t=1.205215463
+N=534 half=O k=5 UNSAT nodes=424261 t=.075530311
+N=533 half=E k=6 UNSAT nodes=9017365 t=1.270749858
+N=535 half=E k=5 UNSAT nodes=430761 t=.074176860
+N=533 half=O k=6 UNSAT nodes=8591596 t=1.307761992
+N=534 half=E k=6 UNSAT nodes=9017365 t=1.267171265
+N=535 half=O k=5 UNSAT nodes=432944 t=.078709601
+N=536 half=E k=5 UNSAT nodes=430761 t=.068503434
+N=534 half=O k=6 UNSAT nodes=8580612 t=1.219518454
+N=536 half=O k=5 UNSAT nodes=429255 t=.075489576
+N=535 half=E k=6 UNSAT nodes=8992572 t=1.256192692
+N=537 half=E k=5 UNSAT nodes=457012 t=.077541253
+N=536 half=E k=6 UNSAT nodes=8992572 t=1.143218262
+N=535 half=O k=6 UNSAT nodes=8980840 t=1.255274145
+N=537 half=O k=5 UNSAT nodes=429255 t=.075664292
+N=538 half=E k=5 UNSAT nodes=457012 t=.079403778
+N=536 half=O k=6 UNSAT nodes=8959390 t=1.251622697
+N=538 half=O k=5 UNSAT nodes=427175 t=.075197675
+N=537 half=O k=6 UNSAT nodes=8959390 t=1.255356155
+N=537 half=E k=6 UNSAT nodes=9361835 t=1.309273111
+N=539 half=E k=5 UNSAT nodes=462453 t=.079750229
+N=539 half=O k=5 UNSAT nodes=449340 t=.071746143
+N=538 half=E k=6 UNSAT nodes=9361835 t=1.311402399
+N=540 half=E k=5 UNSAT nodes=462453 t=.079218249
+N=538 half=O k=6 UNSAT nodes=8947958 t=1.219479356
+N=540 half=O k=5 UNSAT nodes=442583 t=.079345895
+N=539 half=E k=6 UNSAT nodes=9351930 t=1.315956026
+N=540 half=E k=6 UNSAT nodes=9351930 t=1.153909196
+N=539 half=O k=6 UNSAT nodes=9343671 t=1.309041914
+N=540 half=O k=6 UNSAT nodes=9353592 t=1.275267108
